@@ -1,0 +1,158 @@
+import { LongformLayout } from "@/components/longform-layout";
+import { longformProjects } from "@/lib/content";
+
+export const metadata = {
+  title: "Building a scalable workflow builder for hiring automation | Aagam Shah",
+  description: "Turning workflow configuration from an engineering bottleneck into a product capability."
+};
+
+<LongformLayout project={longformProjects["building-a-scalable-workflow-builder-for-hiring-automation"]}>
+## Overview
+
+At Phenom, I worked on scaling the Automation Engine — a platform designed to automate key parts of the hiring process like job matching, screening, and scheduling.
+
+The capability already existed.
+
+The problem was: it didn’t scale.
+
+Every workflow had to be set up with engineering support, which slowed down implementations and made it hard to adapt workflows across customers.
+
+I led product strategy and prioritization to shift this from an engineering-dependent setup to a workflow builder that teams could use themselves.
+
+## The problem
+
+At the time, creating or modifying a workflow looked like this:
+
+- implementation teams identified a requirement
+- raised a request to engineering
+- waited for changes
+- repeated the process for every variation
+
+This created a few obvious issues:
+
+- implementations were slower than they needed to be
+- engineering became a bottleneck
+- workflows weren’t easy to customize per customer
+- scaling across multiple customers was difficult
+
+The product wasn’t the limitation.  
+The way it was configured was.
+
+## The key insight
+
+The bottleneck wasn’t missing features — it was how hard it was to configure them.
+
+We were treating workflow creation as an engineering task.  
+It needed to be a product capability.
+
+Implementation teams didn’t need more features.  
+They needed a way to build and adjust workflows on their own, quickly.
+
+## My role
+
+I owned:
+
+- product strategy and roadmap prioritization
+- defining the MVP scope
+- aligning engineering, design, and QA
+- shaping how the product would be rolled out and adopted
+
+I worked with:
+
+- 6 engineers
+- 2 designers
+- 4 QA engineers
+- multiple cross-functional teams across implementations
+
+## What we changed
+
+### 1. Built for internal teams first
+
+We didn’t try to make this fully customer-facing immediately.  
+We started with internal implementation teams so we could:
+
+- move faster
+- learn from real use cases
+- refine the system before scaling it
+
+### 2. Introduced a template-based workflow model
+
+Instead of building workflows from scratch every time, we made them reusable.
+
+Teams could:
+
+- create workflows once
+- save and duplicate them
+- adapt them for different customers
+
+This improved both speed and consistency.
+
+### 3. Scoped the first version carefully
+
+We focused on the highest-impact channels first:
+
+- chatbot
+- career site
+
+Instead of trying to support everything at once.
+
+### 4. Kept flexibility without making it overwhelming
+
+We focused on:
+
+- supporting core steps like screening, scheduling, and branching
+- while keeping the setup understandable
+
+The goal was:  
+powerful enough to be useful, simple enough to be used
+
+## What this unlocked
+
+Instead of relying on engineering, teams could now:
+
+- build and modify workflows directly
+- create different candidate journeys based on inputs
+- automate key steps like screening and scheduling
+- reuse and scale workflows across customers
+
+This changed workflow creation from a service to a product capability.
+
+## Impact
+
+- implementation time reduced from 6 weeks → 3 weeks
+- 40% reduction in engineering tickets
+- 65% reduction in engineering touchpoints
+- 45 customers onboarded onto Automation Engine
+- 150+ workflows configured
+
+More importantly:  
+We removed engineering as a bottleneck and made workflow configuration scalable.
+
+## Tradeoffs
+
+We were intentional about what we didn’t do:
+
+- didn’t build a fully customer-ready version immediately
+- didn’t support every channel or edge case
+- didn’t optimize for maximum flexibility
+
+Instead, we focused on:
+
+- getting the core system right
+- proving it worked in real implementations
+- building a strong foundation before expanding
+
+## What I’d improve next
+
+- better visibility into how workflows are performing
+- smarter suggestions for building workflows
+- expanding toward full self-serve for customers
+- deeper integrations across systems
+
+## Final takeaway
+
+Automation only works at scale when people can actually use it.
+
+If a system depends on engineering to operate, it won’t scale.  
+If users can operate it themselves, it becomes leverage.
+</LongformLayout>

@@ -109,10 +109,25 @@ export const featuredWork = [
   {
     category: "Project",
     title: "Opportunity Radar",
-    impact: "A concept for finding higher-signal opportunities faster",
+    descriptor: "A TOOL FOR FINDING HIGHER-SIGNAL OPPORTUNITIES FASTER",
     summary:
-      "A product built to surface higher-signal opportunities from noisy information streams.",
+      "A product designed to surface higher-signal opportunities from noisy information streams.",
     href: "https://github.com/Aagam2020/opportunity-radar",
+    ctaLabel: "VIEW PRODUCT",
+    externalLabel: "BUILT & SHIPPED",
+    externalAriaLabel: "View Opportunity Radar product in a new tab",
+    external: true
+  },
+  {
+    category: "Project",
+    title: "ImageTrust",
+    descriptor: "AN AI TOOL FOR EVALUATING IMAGE TRUST AND AUTHENTICITY",
+    summary:
+      "A consumer-facing product that helps users assess whether an image looks trustworthy, with explainable reasoning instead of black-box output.",
+    href: "https://imagetruust.vercel.app/",
+    ctaLabel: "VIEW PRODUCT",
+    externalLabel: "BUILT & SHIPPED",
+    externalAriaLabel: "View ImageTrust product in a new tab",
     external: true
   }
 ] as const;

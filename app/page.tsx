@@ -199,9 +199,9 @@ export default function HomePage() {
             </p>
           </FadeIn>
 
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="selected-work-grid">
             {featuredWork.map((item, index) => (
-              <FadeIn key={item.title} delay={index * 0.05}>
+              <FadeIn key={item.title} delay={index * 0.05} className="selected-work-item">
                 <WorkCard {...item} />
               </FadeIn>
             ))}
